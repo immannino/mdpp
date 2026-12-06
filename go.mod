@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/MichaelMure/go-term-markdown v0.1.4
-	github.com/fatih/color v1.9.0
+	github.com/fatih/color v1.19.0
 	github.com/urfave/cli/v3 v3.14.0
 	golang.org/x/term v0.48.0
 )
@@ -19,8 +19,8 @@ require (
 	github.com/gomarkdown/markdown v0.0.0-20191123064959-2c17d62f5098 // indirect
 	github.com/kyokomi/emoji/v2 v2.2.8 // indirect
 	github.com/lucasb-eyer/go-colorful v1.0.3 // indirect
-	github.com/mattn/go-colorable v0.1.4 // indirect
-	github.com/mattn/go-isatty v0.0.11 // indirect
+	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mattn/go-runewidth v0.0.12 // indirect
 	github.com/rivo/uniseg v0.1.0 // indirect
 	golang.org/x/image v0.0.0-20191206065243-da761ea9ff43 // indirect
