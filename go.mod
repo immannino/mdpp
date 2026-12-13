@@ -6,7 +6,7 @@ require (
 	github.com/MichaelMure/go-term-markdown v0.1.4
 	github.com/fatih/color v1.19.0
 	github.com/urfave/cli/v3 v3.14.0
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 )
 
 require (
@@ -25,5 +25,5 @@ require (
 	github.com/rivo/uniseg v0.1.0 // indirect
 	golang.org/x/image v0.0.0-20191206065243-da761ea9ff43 // indirect
 	golang.org/x/net v0.0.0-20190813141303-74dc4d7220e7 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
