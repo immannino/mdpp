@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/MichaelMure/go-term-markdown v0.1.4
 	github.com/fatih/color v1.19.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	golang.org/x/term v0.49.0
 )
 
